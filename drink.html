@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amore Italian Cafe - Drink Menu</title>
+    <!-- One Google Font (Playfair Display) for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand-link">
+                <img src="images/amore-logo.png" alt="Amore Italian Cafe logo" class="brand-logo">
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="story.html" class="nav-link">Story</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="visit.html" class="nav-link">Visit</a></li>
+                <li>
+                    <a href="https://wa.me/919310185329?text=Hello%20Amore%2C%20I%20would%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="nav-link nav-outline">Book a Table</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- First page cover intro from Amore Food Catalogue -->
+        <section class="catalogue-cover">
+            <img src="images/menu-cover-bg.jpg" alt="Amore Italian Cafe interior with red counter and tables" class="catalogue-bg">
+            <div class="container catalogue-cover-grid">
+                <div class="catalogue-cover-card">
+                    <h1 class="catalogue-tagline">Perfect for Dates · Friends · Family</h1>
+                    <p class="catalogue-tagline-sub">Fresh · Authentic · Delicious</p>
+                    <div class="catalogue-switch">
+                        <a href="eat.html" class="btn-switch">Eat Menu</a>
+                        <a href="drink.html" class="btn-switch active">Drink Menu</a>
+                        <a href="Amore-Menu.pdf" target="_blank" rel="noopener noreferrer" class="btn-switch">Download Menu</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick category navigation -->
+        <nav class="category-nav" aria-label="Drink menu categories">
+            <ul class="category-nav-list">
+                <li><a href="#coffee" class="category-pill">Coffee</a></li>
+                <li><a href="#coolers" class="category-pill">Coolers</a></li>
+                <li><a href="#shakes" class="category-pill">Shakes</a></li>
+                <li><a href="#slush" class="category-pill">Slush</a></li>
+                <li><a href="#winter-specials" class="category-pill">Winter Specials</a></li>
+                <li><a href="#beverages" class="category-pill">Beverages</a></li>
+            </ul>
+        </nav>
+
+        <!-- Drink Menu Categories -->
+        <section class="menu-section">
+            <div class="container">
+                <div id="coffee" class="menu-category">
+                    <h2 class="category-heading">Coffee</h2>
+
+                    <h3 class="subcategory-heading">Black Coffee</h3>
+                    <div class="subcategory-showcase">
+                        <img src="images/menu/coffee-black.png" alt="Black coffee served in a white porcelain cup" class="subcategory-img" loading="lazy">
+                    </div>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Espresso</h4>
+                                <span class="menu-item-price">&#8377;100</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Americano</h4>
+                                <span class="menu-item-price">&#8377;130</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Iced Americano</h4>
+                                <span class="menu-item-price">&#8377;150</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Iced Orange Americano</h4>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <h3 class="subcategory-heading">Hot Coffee</h3>
+                    <div class="subcategory-showcase">
+                        <img src="images/menu/coffee-hot.png" alt="Hot cappuccino with heart latte art" class="subcategory-img" loading="lazy">
+                    </div>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Cappuccino</h4>
+                                <span class="menu-item-price">&#8377;160</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Latte</h4>
+                                <span class="menu-item-price">&#8377;160</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Hazelnut Latte</h4>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Caramel Latte</h4>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <h3 class="subcategory-heading">Cold Coffee</h3>
+                    <div class="subcategory-showcase">
+                        <img src="images/menu/coffee-cold.png" alt="Chilled cold coffee glasses with strawberries and coffee beans" class="subcategory-img" loading="lazy">
+                    </div>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Iced Latte</h4>
+                                <span class="menu-item-price">&#8377;150</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Iced Mocha</h4>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Tiramisu Latte</h4>
+                                <span class="menu-item-price">&#8377;220</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Standard Cold Coffee</h4>
+                                <span class="menu-item-price">&#8377;160</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Strawberry Latte</h4>
+                                <span class="menu-item-price">&#8377;220</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Hazelnut Cold Coffee</h4>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h4 class="menu-item-name">Caramel Cold Coffee</h4>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="coolers" class="menu-category">
+                    <h2 class="category-heading">Coolers</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/cooler-watermelon-mojito.png" alt="Watermelon Mojito tall iced glass with lime" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Watermelon Mojito</h3>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/cooler-virgin-mojito.png" alt="Virgin Mojito with fresh mint leaves and lemon" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Virgin Mojito</h3>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/cooler-peach-iced-tea.png" alt="Peach Iced Tea served chilled with lemon slice" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Peach Iced Tea</h3>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/cooler-pina-colada.png" alt="Pina Colada garnished with pineapple wedge" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Pina Colada</h3>
+                                <span class="menu-item-price">&#8377;220</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/cooler-lemon-iced-tea.png" alt="Lemon Iced Tea with mint and lemon garnish" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Lemon Iced Tea</h3>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="shakes" class="menu-category">
+                    <h2 class="category-heading">Shakes</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/shake-biscoff.png" alt="Biscoff shake topped with Lotus Biscoff biscuit" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Biscoff</h3>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/shake-nutella.png" alt="Nutella Shake topped with chocolate hazelnut rim" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Nutella Shake</h3>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/shake-strawberry.png" alt="Strawberry shake with fresh strawberries" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Strawberry</h3>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/shake-butterscotch.png" alt="Butterscotch shake topped with crunchy caramel" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Butterscotch</h3>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/shake-tiramisu.png" alt="Tiramisu shake topped with coffee cookie crumble" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Tiramisu</h3>
+                                <span class="menu-item-price">&#8377;250</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/shake-blueberry.png" alt="Blueberry berry-swirl shake" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Blueberry</h3>
+                                <span class="menu-item-price">&#8377;210</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/shake-oreo.png" alt="Oreo shake topped with crushed Oreo cookies" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Oreo</h3>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/shake-choco-peanut.png" alt="Choco Peanut butter shake topped with peanuts" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Choco Peanut</h3>
+                                <span class="menu-item-price">&#8377;200</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="slush" class="menu-category">
+                    <h2 class="category-heading">Slush</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/slush-watermelon.png" alt="Watermelon Slush garnished with fresh watermelon" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Watermelon Slush</h3>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/slush-mango.png" alt="Mango Slush served chilled with mango slices" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Mango Slush</h3>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/slush-pineapple.png" alt="Pineapple Slush garnished with fresh pineapple" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Pineapple Slush</h3>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="winter-specials" class="menu-category">
+                    <h2 class="category-heading">Winter Specials</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/winter-hot-chocolate.png" alt="Hot Chocolate topped with whipped cream and marshmallow" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Hot Chocolate</h3>
+                                <span class="menu-item-price">&#8377;220</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/winter-lemon-mint-tea.png" alt="Warm Lemon Mint Tea in a clear mug" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Lemon Mint Tea</h3>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="beverages" class="menu-category menu-category-last">
+                    <h2 class="category-heading">Beverages</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Diet Coke</h3>
+                                <span class="menu-item-price">&#8377;80</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Coke</h3>
+                                <span class="menu-item-price">&#8377;80</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Thumbs Up</h3>
+                                <span class="menu-item-price">&#8377;80</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Sprite</h3>
+                                <span class="menu-item-price">&#8377;80</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact page details from Amore Food Catalogue -->
+        <section class="menu-contact-section">
+            <img src="images/visit-painting.jpg" alt="Abstract painting in reds and oranges from Amore Italian Cafe" class="visit-bg">
+
+            <div class="menu-contact-box">
+                <h2 class="menu-contact-brand">Amore</h2>
+                <p class="menu-contact-sub">Italian Cafe · Contact &amp; Location</p>
+
+                <ul class="menu-contact-list">
+                    <li>Instagram: <a href="https://www.instagram.com/amorecafe_official" target="_blank" rel="noopener noreferrer" class="text-link">@amorecafe_official</a></li>
+                    <li>WhatsApp: <a href="https://wa.me/919217235551" target="_blank" rel="noopener noreferrer" class="text-link">+91 92172 35551</a></li>
+                    <li>Call: <a href="tel:+919310185329" class="text-link">+91 93101 85329</a></li>
+                    <li>Plot 133-134, Pocket 10, Sector 24, Rohini, Ground Floor, Delhi, 110085</li>
+                </ul>
+
+                <div class="menu-contact-actions">
+                    <a href="visit.html" class="btn-primary">Book a Table</a>
+                    <a href="eat.html" class="btn-outline">View Eat Menu &rarr;</a>
+                    <a href="Amore-Menu.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">Download Menu</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <a href="index.html" class="brand-link">
+                <img src="images/amore-logo.png" alt="Amore Italian Cafe logo" class="footer-logo">
+            </a>
+            <p class="footer-info">
+                Instagram: <a href="https://www.instagram.com/amorecafe_official" target="_blank" rel="noopener noreferrer" class="footer-link">amorecafe_official</a>
+                · Call: <a href="tel:+919310185329" class="footer-link">+91 93101 85329</a>
+                · <a href="https://wa.me/919310185329" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp</a>
+                · Sector 24, Rohini, Delhi 110085
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

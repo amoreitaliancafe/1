@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amore Italian Cafe - Visit &amp; Book a Table</title>
+    <!-- One Google Font (Playfair Display) for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand-link">
+                <img src="images/amore-logo.png" alt="Amore Italian Cafe logo" class="brand-logo">
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="story.html" class="nav-link">Story</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="visit.html" class="nav-link active">Visit</a></li>
+                <li>
+                    <a href="https://wa.me/919310185329?text=Hello%20Amore%2C%20I%20would%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="nav-link nav-outline">Book a Table</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1 class="page-title">Visit &amp; Book a Table</h1>
+                <p class="page-subtitle">Monday to Sunday · 11 am to 11 pm · Sector 24, Rohini, Delhi</p>
+            </div>
+        </section>
+
+        <!-- Visit & table booking section with cafe painting background -->
+        <section class="visit-section">
+            <img src="images/visit-painting.jpg" alt="Abstract painting in reds and oranges from Amore Italian Cafe" class="visit-bg">
+
+            <div class="visit-wrapper">
+                <div class="visit-box">
+                    <h2 class="section-heading">Book a Table</h2>
+
+                    <div class="booking-header">
+                        <span class="booking-tag">CONFIRMATION</span>
+                        <span class="booking-note">Direct via WhatsApp or phone</span>
+                    </div>
+
+                    <form action="https://wa.me/919310185329" method="get" target="_blank" id="booking-form" class="booking-form">
+                        <!-- Combined text sent to WhatsApp when form submits -->
+                        <input type="text" id="wa-message" name="text" class="hidden-input">
+
+                        <div class="field-group">
+                            <label for="booking-name" class="field-label">NAME</label>
+                            <input type="text" id="booking-name" required minlength="2" class="field-input">
+                        </div>
+
+                        <div class="field-group">
+                            <div class="field-label-row">
+                                <label for="booking-guests" class="field-label">GUESTS</label>
+                                <div class="guest-options">
+                                    <button type="button" class="guest-btn active" data-guests="2">2</button>
+                                    <button type="button" class="guest-btn" data-guests="4">4</button>
+                                    <button type="button" class="guest-btn" data-guests="6">6</button>
+                                    <button type="button" class="guest-btn" data-guests="8">8</button>
+                                </div>
+                            </div>
+                            <input type="number" id="booking-guests" value="2" required class="field-input">
+                        </div>
+
+                        <div class="field-group">
+                            <label for="booking-date" class="field-label">DATE (DD/MM/YYYY)</label>
+                            <input type="text" id="booking-date" value="07/12/2026" required class="field-input">
+                        </div>
+
+                        <div class="field-group">
+                            <label for="booking-time" class="field-label">TIME (E.G. 7:30 PM)</label>
+                            <input type="text" id="booking-time" value="7:30 PM" required class="field-input">
+                        </div>
+
+                        <div class="booking-actions">
+                            <button type="submit" class="btn-primary btn-full">Reserve on WhatsApp &rarr;</button>
+                            <a href="tel:+919310185329" class="btn-outline btn-full">Call +91 93101 85329</a>
+                        </div>
+                    </form>
+
+                    <hr class="visit-divider">
+
+                    <h2 class="section-heading">Find Us</h2>
+
+                    <iframe
+                        class="visit-map-frame"
+                        src="https://www.google.com/maps?q=Amore+Italian+Cafe,+Sector+23+Rd,+Pocket+10,+Sector+24,+Rohini,+Delhi+110085&output=embed"
+                        title="Map of Amore Italian Cafe in Rohini, Delhi"
+                        loading="lazy">
+                    </iframe>
+
+                    <p class="visit-address-line">Sector 23 Rd, Pocket 10,</p>
+                    <p class="visit-address-line visit-address-last">Sector 24, Rohini, Delhi 110085</p>
+
+                    <div class="visit-contact">
+                        <p class="contact-heading"><strong>Contact</strong></p>
+                        <p class="contact-item">
+                            <a href="https://www.instagram.com/amorecafe_official" target="_blank" rel="noopener noreferrer" class="text-link">@amorecafe_official</a>
+                        </p>
+                        <p class="contact-item">
+                            <a href="tel:+919310185329" class="text-link">93101 85329</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <a href="index.html" class="brand-link">
+                <img src="images/amore-logo.png" alt="Amore Italian Cafe logo" class="footer-logo">
+            </a>
+            <p class="footer-info">
+                Instagram: <a href="https://www.instagram.com/amorecafe_official" target="_blank" rel="noopener noreferrer" class="footer-link">amorecafe_official</a>
+                · Call: <a href="tel:+919310185329" class="footer-link">+91 93101 85329</a>
+                · <a href="https://wa.me/919310185329" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp</a>
+                · Sector 24, Rohini, Delhi 110085
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amore Italian Cafe - Eat Menu</title>
+    <!-- One Google Font (Playfair Display) for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand-link">
+                <img src="images/amore-logo.png" alt="Amore Italian Cafe logo" class="brand-logo">
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="story.html" class="nav-link">Story</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="visit.html" class="nav-link">Visit</a></li>
+                <li>
+                    <a href="https://wa.me/919310185329?text=Hello%20Amore%2C%20I%20would%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="nav-link nav-outline">Book a Table</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- First page cover intro from Amore Food Catalogue -->
+        <section class="catalogue-cover">
+            <img src="images/menu-cover-bg.jpg" alt="Amore Italian Cafe interior with red counter and tables" class="catalogue-bg">
+            <div class="container catalogue-cover-grid">
+                <div class="catalogue-cover-card">
+                    <h1 class="catalogue-tagline">Perfect for Dates · Friends · Family</h1>
+                    <p class="catalogue-tagline-sub">Fresh · Authentic · Delicious</p>
+                    <div class="catalogue-switch">
+                        <a href="eat.html" class="btn-switch active">Eat Menu</a>
+                        <a href="drink.html" class="btn-switch">Drink Menu</a>
+                        <a href="Amore-Menu.pdf" target="_blank" rel="noopener noreferrer" class="btn-switch">Download Menu</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick category navigation -->
+        <nav class="category-nav" aria-label="Eat menu categories">
+            <ul class="category-nav-list">
+                <li><a href="#pizza" class="category-pill">Pizza</a></li>
+                <li><a href="#pasta" class="category-pill">Pasta</a></li>
+                <li><a href="#lasagna" class="category-pill">Lasagna</a></li>
+                <li><a href="#garlic-breads" class="category-pill">Garlic Breads</a></li>
+                <li><a href="#salads" class="category-pill">Salads</a></li>
+                <li><a href="#toast" class="category-pill">Toast</a></li>
+                <li><a href="#winter-specials" class="category-pill">Winter Specials</a></li>
+                <li><a href="#fries" class="category-pill">Fries</a></li>
+                <li><a href="#sandwich" class="category-pill">Sandwich</a></li>
+                <li><a href="#dessert" class="category-pill">Dessert</a></li>
+            </ul>
+        </nav>
+
+        <!-- Eat Menu Categories -->
+        <section class="menu-section">
+            <div class="container">
+                <div id="pizza" class="menu-category">
+                    <h2 class="category-heading">Pizza</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/pizza-margherita.jpg" alt="Margherita pizza topped with tomato sauce and basil leaves" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Margherita</h3>
+                                <span class="menu-item-price">&#8377;325</span>
+                            </div>
+                            <p class="menu-item-desc">Fresh tomato sauce, mozzarella cheese, basil</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/pizza-farmhouse.jpg" alt="Farmhouse pizza with mushrooms, onions, and jalapenos" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Farmhouse</h3>
+                                <span class="menu-item-price">&#8377;360</span>
+                            </div>
+                            <p class="menu-item-desc">Mushroom, onion, jalapeno, mozzarella</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/pizza-garden-feast.jpg" alt="Garden Feast pizza with capsicum, baby corn, and black olives" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Garden Feast</h3>
+                                <span class="menu-item-price">&#8377;360</span>
+                            </div>
+                            <p class="menu-item-desc">Roasted tomato sauce, mozzarella, capsicum, baby corn, black olives</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/pizza-tandoori-paneer.jpg" alt="Tandoori Paneer pizza with spiced paneer, onions, and bell peppers" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Tandoori Paneer</h3>
+                                <span class="menu-item-price">&#8377;450</span>
+                            </div>
+                            <p class="menu-item-desc">In-house tandoori sauce, paneer, onions, roasted bell peppers</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/pizza-roasted-bell-pepper.jpg" alt="Roasted Bell Pepper pizza with mushroom balls, pesto, and cheese sauce" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Roasted Bell Pepper</h3>
+                                <span class="menu-item-price">&#8377;510</span>
+                            </div>
+                            <p class="menu-item-desc">Roasted tomato sauce, roasted bell pepper, onion, mushroom balls, pesto, cheese sauce</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/pizza-truffle-mushroom.jpg" alt="Truffle Mushroom pizza with creamy truffle sauce and mushrooms" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Truffle Mushroom</h3>
+                                <span class="menu-item-price">&#8377;450</span>
+                            </div>
+                            <p class="menu-item-desc">Creamy truffle sauce, pan fried mushrooms, rosemary</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="pasta" class="menu-category">
+                    <h2 class="category-heading">Pasta</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/pasta-baked.jpg" alt="Baked Pasta with melted cheese and toasted garlic bread" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Baked Pasta</h3>
+                                <span class="menu-item-price">&#8377;325</span>
+                            </div>
+                            <p class="menu-item-desc">Spinach, corn &amp; cheese</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/pasta-creamy-fungi.jpg" alt="Creamy Fungi pasta with mushrooms and rosemary" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Creamy Fungi</h3>
+                                <span class="menu-item-price">&#8377;299</span>
+                            </div>
+                            <p class="menu-item-desc">Creamy sauce cooked with mushroom, rosemary</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/pasta-vodka-sauce.jpg" alt="Vodka Sauce Pasta in rich pink mix sauce" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Vodka Sauce Pasta</h3>
+                                <span class="menu-item-price">&#8377;275</span>
+                            </div>
+                            <p class="menu-item-desc">Mix sauce, capsicum, baby corn, mushroom</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/pasta-penne-arrabbiata.jpg" alt="Penne Arrabbiata pasta in red tomato sauce" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Penne Arrabbiata</h3>
+                                <span class="menu-item-price">&#8377;275</span>
+                            </div>
+                            <p class="menu-item-desc">Arrabbiata sauce, capsicum, baby corn, mushroom</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/pasta-pizza-bowl.jpg" alt="Pizza Pasta Bowl served inside a baked bread bowl" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Pizza Pasta Bowl</h3>
+                                <span class="menu-item-price">&#8377;399</span>
+                            </div>
+                            <p class="menu-item-desc">Baked pizza bowl, served with pasta</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/pasta-amore-special.jpg" alt="Amore Special Pasta with basil pesto, marinara, and garlic bread" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Amore Special Pasta</h3>
+                                <span class="menu-item-price">&#8377;349</span>
+                            </div>
+                            <p class="menu-item-desc">Marinara sauce, basil pesto topped with Parmesan cheese</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="lasagna" class="menu-category">
+                    <h2 class="category-heading">Lasagna</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/lasagna-bolognaise.jpg" alt="Bolognaise Sauce Lasagna served with herb garlic bread" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Bolognaise Sauce</h3>
+                                <span class="menu-item-price">&#8377;380</span>
+                            </div>
+                            <p class="menu-item-desc">Minced vegetables slow cooked in roasted tomato sauce</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/lasagna-bianca.jpg" alt="Bianca Lasagna baked with white truffle sauce and cheese" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Bianca Lasagna</h3>
+                                <span class="menu-item-price">&#8377;400</span>
+                            </div>
+                            <p class="menu-item-desc">White truffle sauce, spinach, corn and mushroom</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="garlic-breads" class="menu-category">
+                    <h2 class="category-heading">Garlic Breads</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/bread-garlic-knots.jpg" alt="Garlic Knots plated with herb butter" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Garlic Knots</h3>
+                                <span class="menu-item-price">&#8377;220</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/bread-jalapeno-corn.jpg" alt="Jalapeno and Corn Garlic Bread baked on a wooden board" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Jalape&ntilde;o and Corn Garlic Bread</h3>
+                                <span class="menu-item-price">&#8377;299</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/bread-pizza-garlic.jpg" alt="Pizza Garlic Bread topped with mozzarella and basil" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Pizza Garlic Bread</h3>
+                                <span class="menu-item-price">&#8377;250</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/bread-cheesy-loaf.jpg" alt="Cheesy Garlic Loaf covered in creamy herb cheese sauce" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Cheesy Garlic Loaf</h3>
+                                <span class="menu-item-price">&#8377;270</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="salads" class="menu-category">
+                    <h2 class="category-heading">Salads</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/salad-baked.jpg" alt="Baked Salad with grilled paneer, vegetables, and garlic toast" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Baked Salad</h3>
+                                <span class="menu-item-price">&#8377;350</span>
+                            </div>
+                            <p class="menu-item-desc">Lettuce, bell pepper, grilled paneer, avocado &amp; croutons</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/salad-caesar.jpg" alt="Caesar Salad with broccoli, zucchini, mushrooms, and croutons" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Caesar Salad</h3>
+                                <span class="menu-item-price">&#8377;310</span>
+                            </div>
+                            <p class="menu-item-desc">Broccoli, zucchini, mushrooms, paneer &amp; served with a slice of bread</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="toast" class="menu-category">
+                    <h2 class="category-heading">Toast</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/toast-nutella.jpg" alt="Nutella Toast drizzled with chocolate chips and spread" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Nutella Toast</h3>
+                                <span class="menu-item-price">&#8377;160</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/toast-peanut-butter.jpg" alt="Peanut Butter Toast topped with sesame seeds and caramel drizzle" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Peanut Butter Toast</h3>
+                                <span class="menu-item-price">&#8377;160</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/toast-mushroom.jpg" alt="Mushroom Toast with creamy truffle sauce and cherry tomatoes" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Mushroom Toast</h3>
+                                <span class="menu-item-price">&#8377;260</span>
+                            </div>
+                            <p class="menu-item-desc">Mushroom and creamy truffle sauce</p>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/toast-avocado.jpg" alt="Avocado Toast on sourdough bread topped with black olives" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Avocado Toast</h3>
+                                <span class="menu-item-price">&#8377;260</span>
+                            </div>
+                            <p class="menu-item-desc">Sourdough bread, avocado</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="winter-specials" class="menu-category">
+                    <h2 class="category-heading">Winter Specials</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/winter-mushroom-soup.jpg" alt="Creamy Mushroom Soup served with herb garlic bread" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Mushroom Soup</h3>
+                                <span class="menu-item-price">&#8377;300</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="fries" class="menu-category">
+                    <h2 class="category-heading">Fries</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/fries-classic.jpg" alt="Classic golden salted Fries in a bowl" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Fries</h3>
+                                <span class="menu-item-price">&#8377;140</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/fries-peri-peri.jpg" alt="Peri Peri Fries tossed in spicy seasoning" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Peri Peri Fries</h3>
+                                <span class="menu-item-price">&#8377;170</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/fries-cheesy-peri-peri.jpg" alt="Cheesy Peri Peri Fries topped with melted cheese sauce" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Cheesy Peri Peri Fries</h3>
+                                <span class="menu-item-price">&#8377;225</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="sandwich" class="menu-category">
+                    <h2 class="category-heading">Sandwich</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/sandwich-falafel-pita.jpg" alt="Falafel Pita Bread stuffed with crispy falafel and dip" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Falafel Pita Bread</h3>
+                                <span class="menu-item-price">&#8377;260</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/sandwich-panini.jpg" alt="Grilled Panini sandwich served with tomato dip" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Panini</h3>
+                                <span class="menu-item-price">&#8377;375</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="dessert" class="menu-category menu-category-last">
+                    <h2 class="category-heading">Dessert</h2>
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <img src="images/menu/dessert-strawberry-delight.jpg" alt="Strawberry Delight dessert glass with fresh strawberries" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Strawberry Delight</h3>
+                                <span class="menu-item-price">&#8377;275</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/dessert-calzone.jpg" alt="Sweet Chocolate Calzone served with hazelnut chocolate dip" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Calzone</h3>
+                                <span class="menu-item-price">&#8377;220</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/dessert-tiramisu.jpg" alt="Classic Italian Tiramisu dusted with cocoa powder" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Tiramisu</h3>
+                                <span class="menu-item-price">&#8377;220</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/dessert-affogato.jpg" alt="Affogato vanilla ice cream topped with espresso and chocolate" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Affogato</h3>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <img src="images/menu/dessert-cookie-crumble.jpg" alt="Cookie Crumble ice cream bowl" class="menu-card-img" loading="lazy">
+                            <div class="menu-card-top">
+                                <h3 class="menu-item-name">Cookie Crumble</h3>
+                                <span class="menu-item-price">&#8377;180</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact page details from Amore Food Catalogue -->
+        <section class="menu-contact-section">
+            <img src="images/visit-painting.jpg" alt="Abstract painting in reds and oranges from Amore Italian Cafe" class="visit-bg">
+
+            <div class="menu-contact-box">
+                <h2 class="menu-contact-brand">Amore</h2>
+                <p class="menu-contact-sub">Italian Cafe · Contact &amp; Location</p>
+
+                <ul class="menu-contact-list">
+                    <li>Instagram: <a href="https://www.instagram.com/amorecafe_official" target="_blank" rel="noopener noreferrer" class="text-link">@amorecafe_official</a></li>
+                    <li>WhatsApp: <a href="https://wa.me/919217235551" target="_blank" rel="noopener noreferrer" class="text-link">+91 92172 35551</a></li>
+                    <li>Call: <a href="tel:+919310185329" class="text-link">+91 93101 85329</a></li>
+                    <li>Plot 133-134, Pocket 10, Sector 24, Rohini, Ground Floor, Delhi, 110085</li>
+                </ul>
+
+                <div class="menu-contact-actions">
+                    <a href="visit.html" class="btn-primary">Book a Table</a>
+                    <a href="drink.html" class="btn-outline">View Drink Menu &rarr;</a>
+                    <a href="Amore-Menu.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">Download Menu</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <a href="index.html" class="brand-link">
+                <img src="images/amore-logo.png" alt="Amore Italian Cafe logo" class="footer-logo">
+            </a>
+            <p class="footer-info">
+                Instagram: <a href="https://www.instagram.com/amorecafe_official" target="_blank" rel="noopener noreferrer" class="footer-link">amorecafe_official</a>
+                · Call: <a href="tel:+919310185329" class="footer-link">+91 93101 85329</a>
+                · <a href="https://wa.me/919310185329" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp</a>
+                · Sector 24, Rohini, Delhi 110085
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

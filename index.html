@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amore Italian Cafe - Home</title>
+    <!-- One Google Font (Playfair Display) for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero section with navbar merged onto the photo on larger screens -->
+    <section class="hero">
+        <header class="site-header">
+            <nav class="navbar">
+                <a href="index.html" class="brand-link">
+                    <img src="images/amore-logo.png" alt="Amore Italian Cafe logo" class="brand-logo">
+                </a>
+
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </button>
+
+                <ul id="nav-links" class="nav-links">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="story.html" class="nav-link">Story</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="visit.html" class="nav-link">Visit</a></li>
+                    <li>
+                        <a href="https://wa.me/919310185329?text=Hello%20Amore%2C%20I%20would%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="nav-link nav-outline">Book a Table</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="hero-media">
+            <img src="images/hero-mobile.jpg" alt="Amore Italian Cafe interior with red counter and wooden tables" class="hero-image hero-image-mobile">
+            <img src="images/hero-interior.jpg" alt="Amore Italian Cafe interior with a red counter and wooden tables" class="hero-image hero-image-desktop">
+
+            <div class="hero-overlay">
+                <div class="hero-menu">
+                    <a href="eat.html" class="hero-link">Eat</a>
+                    <a href="drink.html" class="hero-link">Drink</a>
+                    <a href="story.html" class="hero-link">Story</a>
+                    <a href="visit.html" class="hero-link">Visit</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- Opening hours and WhatsApp reservation button -->
+        <section class="hours-section">
+            <div class="container">
+                <h2 class="section-heading">Hours</h2>
+                <p class="hours-text">Monday to Sunday</p>
+                <p class="hours-text hours-time">11 am to 11 pm</p>
+                <a href="https://wa.me/919310185329?text=Hello%20Amore%2C%20I%20would%20like%20to%20make%20a%20reservation." target="_blank" rel="noopener noreferrer" class="btn-primary btn-large">Make a Reservation</a>
+            </div>
+        </section>
+
+        <!-- Visit us section with cafe painting background and info box -->
+        <section class="visit-section">
+            <img src="images/visit-painting.jpg" alt="Abstract painting in reds and oranges from Amore Italian Cafe" class="visit-bg">
+
+            <div class="visit-wrapper">
+                <div class="visit-box">
+                    <h2 class="section-heading">Visit us</h2>
+
+                    <iframe
+                        class="visit-map-frame"
+                        src="https://www.google.com/maps?q=Amore+Italian+Cafe,+Sector+23+Rd,+Pocket+10,+Sector+24,+Rohini,+Delhi+110085&output=embed"
+                        title="Map of Amore Italian Cafe in Rohini, Delhi"
+                        loading="lazy">
+                    </iframe>
+
+                    <p class="visit-address-line">Sector 23 Rd, Pocket 10,</p>
+                    <p class="visit-address-line visit-address-last">Sector 24, Rohini, Delhi 110085</p>
+
+                    <div class="visit-contact">
+                        <p class="contact-heading"><strong>Contact</strong></p>
+                        <p class="contact-item">
+                            <a href="https://www.instagram.com/amorecafe_official" target="_blank" rel="noopener noreferrer" class="text-link">@amorecafe_official</a>
+                        </p>
+                        <p class="contact-item">
+                            <a href="tel:+919310185329" class="text-link">93101 85329</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <a href="index.html" class="brand-link">
+                <img src="images/amore-logo.png" alt="Amore Italian Cafe logo" class="footer-logo">
+            </a>
+            <p class="footer-info">
+                Instagram: <a href="https://www.instagram.com/amorecafe_official" target="_blank" rel="noopener noreferrer" class="footer-link">amorecafe_official</a>
+                · Call: <a href="tel:+919310185329" class="footer-link">+91 93101 85329</a>
+                · <a href="https://wa.me/919310185329" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp</a>
+                · Sector 24, Rohini, Delhi 110085
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
